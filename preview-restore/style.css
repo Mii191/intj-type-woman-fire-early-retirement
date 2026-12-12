@@ -50,3 +50,6 @@ img{max-width:100%;height:auto}
  .site-name{font-size:21px}
  body{background-attachment:scroll}
 }
+
+.card-thumb{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:10px}
+.entry-thumb{width:100%;height:auto;display:block;margin:12px 0}
