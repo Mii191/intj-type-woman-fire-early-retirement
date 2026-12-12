@@ -67,3 +67,15 @@ img{max-width:100%;height:auto}
 .support-box{border:1px solid #84172f;padding:20px;margin:28px 0;text-align:center}
 .author-bottom{border:1px solid #333;padding:20px;margin:28px 0}
 .search-results li{padding:8px 0;border-bottom:1px solid #2c2c2c}
+.share-buttons{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.share-buttons a,.share-buttons button{flex:1;min-width:90px;text-align:center;padding:8px 4px;border:1px solid #444;background:#222;color:#d3d3d3;text-decoration:none;cursor:pointer;font-size:14px}
+.share-buttons a:hover,.share-buttons button:hover{background:#84172f;color:#f6f6f6}
+.popular-list{list-style:none;padding:0;counter-reset:pop}
+.popular-list li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #2c2c2c;counter-increment:pop}
+.popular-list li::before{content:counter(pop);flex:none;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;background:#555;color:#fff;font-weight:700}
+.popular-list li:nth-child(1)::before{background:#EFAF00}
+.popular-list li:nth-child(2)::before{background:#9EACB4}
+.popular-list li:nth-child(3)::before{background:#BA6E40}
+.popular-list img{flex:none;width:75px;height:75px;object-fit:cover}
+.popular-list a{color:#d3d3d3;text-decoration:none}
+.popular-list a:hover{color:#3fa3ff}
