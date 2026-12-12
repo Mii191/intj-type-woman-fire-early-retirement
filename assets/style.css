@@ -1,0 +1,69 @@
+/* 旧サイト復元プレビュー: Cocoon skin-dark-enji + DB抽出設定に基づく再構成 */
+*{box-sizing:border-box}
+body{margin:0;font-family:"M PLUS 1p",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;font-size:15px;line-height:1.8;color:#d3d3d3;background:#dd33bb url("/wp-content/uploads/2022/07/7J9A3413.jpg") left top/cover no-repeat fixed}
+a{color:#f0b8c8;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+.header{background:#191919 url("/wp-content/uploads/2022/11/25384757_m2.jpg") center/cover no-repeat;box-shadow:0 6px 5px -3px rgba(0,0,0,.24)}
+.header-in{max-width:1240px;margin:0 auto;padding:28px 16px;text-align:center}
+.site-name{color:#d3d3d3;font-size:28px;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.navi{background:#84172f;text-align:center}
+.navi a{display:inline-block;color:#f6f6f6;padding:10px 22px;transition:.3s}
+.navi a:hover{background:rgba(0,146,80,.8);text-decoration:none}
+.wrap{max-width:1240px;margin:24px auto;padding:0 12px;display:flex;gap:20px;align-items:flex-start}
+.main{flex:1;min-width:0;background:#191919;padding:10px}
+.sidebar{width:320px;flex-shrink:0;background:#191919;padding:16px}
+.sidebar-scroll{position:sticky;top:16px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#1d1b1b;border:1px solid #332f2f}
+.card:nth-child(odd){background:linear-gradient(#1d1b1b,#381c22)}
+.card a{display:block;padding:16px;color:#d3d3d3}.card a:hover{text-decoration:none;opacity:.85}
+.card h2{font-size:17px;line-height:1.5;margin:8px 0}
+.card p{color:#aaa;font-size:13px;margin:0}
+.cat{background:#84172f;color:#f6f6f6;font-size:11px;padding:2px 8px;margin-right:6px}
+.date{color:#999;font-size:12px}
+.widget{margin-bottom:28px}
+.widget-title{font-size:17px;border-bottom:2px solid #84172f;padding-bottom:6px;margin:0 0 12px}
+.widget ul{list-style:none;margin:0;padding:0}
+.widget li{padding:6px 0;border-bottom:1px solid #2c2c2c}
+.widget li a{color:#d3d3d3}
+.new-entries .date{display:block}
+.author-box{text-align:center}
+.author-label{font-size:13px;color:#f0b8c8}
+.author-img{width:160px;height:160px;object-fit:cover;border-radius:50%;margin:10px auto;display:block}
+.author-name{font-weight:700;font-size:18px}
+.author-desc{text-align:left;font-size:14px}
+.follow{margin-top:10px;font-size:13px}
+.search form{display:flex}.search input{flex:1;padding:8px;background:#222;border:1px solid #444;color:#d3d3d3}
+.search button{background:#84172f;color:#f6f6f6;border:0;padding:8px 14px}
+.entry h1{font-size:26px;line-height:1.5}
+.entry-meta{color:#999;margin-bottom:20px}
+.entry-body .red{color:#ff6b6b}
+.marker-under-red{background:linear-gradient(transparent 60%,rgba(255,80,80,.45) 60%)}
+.blogcard{border:1px solid #444;padding:12px;margin:16px 0;background:#222}
+.footer{background:#191919;text-align:center;padding:28px 16px;margin-top:24px}
+.footer nav a{margin:0 12px;color:#d3d3d3}
+@media(max-width:900px){
+ .wrap{flex-direction:column}
+ .sidebar{width:100%}
+ .sidebar-scroll{position:static}
+ .cards{grid-template-columns:1fr}
+ .site-name{font-size:21px}
+ body{background-attachment:scroll}
+}
+
+.card-thumb{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:10px}
+.entry-thumb{width:100%;height:auto;display:block;margin:12px 0}
+
+.pager{margin:24px 0;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.pager a,.pager span{padding:6px 12px;border:1px solid #444;color:#d3d3d3}
+.pager .cur{background:#84172f;color:#f6f6f6}
+.list-title{font-size:22px;border-bottom:2px solid #84172f;padding-bottom:8px}
+.entry-body{overflow-wrap:break-word}
+.entry-body table{max-width:100%}
+.related-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.related-grid .card h3{font-size:14px;line-height:1.5;margin:6px 0}
+@media(max-width:900px){.related-grid{grid-template-columns:1fr 1fr}}
+.prev-next{display:flex;justify-content:space-between;gap:16px;margin:28px 0;border-top:1px solid #333;padding-top:16px}
+.support-box{border:1px solid #84172f;padding:20px;margin:28px 0;text-align:center}
+.author-bottom{border:1px solid #333;padding:20px;margin:28px 0}
+.search-results li{padding:8px 0;border-bottom:1px solid #2c2c2c}
